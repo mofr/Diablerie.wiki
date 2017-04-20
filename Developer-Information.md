@@ -4,13 +4,13 @@
 
 To avoid further clutter here are some basic rules for any developer:
 
-http://www.dofactory.com/reference/csharp-coding-standards
+[C# coding standards](http://www.dofactory.com/reference/csharp-coding-standards)
 
 ### 1.2.Code commenting
 
 Usually code commenting that can be converted in C# is done using the triple slash ```\\\``` instead of a double slash. Inside these comments it is advised to use ```<XML>```Tags for the markup. 
 
-Information can be found here: https://msdn.microsoft.com/en-us/library/5ast78ax.aspx
+Information can be found here: [XML Document Markup](https://msdn.microsoft.com/en-us/library/5ast78ax.aspx)
 
 If you need a cheatsheet as for which tags can be used you can refer here:
 
