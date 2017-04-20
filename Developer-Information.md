@@ -12,6 +12,7 @@ Usually code commenting that can be converted in C# is done using the triple sla
 
 Information can be found here: [XML Document Markup](https://msdn.microsoft.com/en-us/library/5ast78ax.aspx)
 
-If you need a cheatsheet as for which tags can be used you can refer here:
+If you need a cheatsheet as for which tags can be used you can referto the [Cheat sheet](https://github.com/mofr/Diablerie/wiki/XML-Documentation-Cheatsheet)
 
-TODO
+
+
