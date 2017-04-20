@@ -2,7 +2,7 @@
 
 For various introductions into the project you can refer here:
 
-* Developer Information 
+* [Developer Information](https://github.com/mofr/Diablerie/wiki/Developer-Information)
 
 
 
